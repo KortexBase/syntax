@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} — syntax{% else %}syntax — la mémoire vivante des langages de programmation{% endif %}</title>
+  <meta name="description" content="Le site du projet officiel syntax : ses agents, leur page dédiée — le persona une fois, le catalogue de leurs plateformes.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2020%2020'%3E%3Crect%20width='20'%20height='20'%20rx='5'%20fill='%233d3887'/%3E%3Cpath%20d='M10%203.2l6.4%203.1L10%209.4%203.6%206.3z'%20fill='%23f7f4ed'/%3E%3Cpath%20d='M3.6%209l6.4%203.1L16.4%209l0%201.8-6.4%203.1L3.6%2010.8z'%20fill='%23eceaf8'/%3E%3Cpath%20d='M3.6%2013l6.4%203.1L16.4%2013l0%201.8-6.4%203.1L3.6%2014.8z'%20fill='%23c3c0ee'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="syntax — accueil">
+        <svg width="26" height="26" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+          <path d="M10 3.2l6.4 3.1L10 9.4 3.6 6.3z" fill="#3d3887"/>
+          <path d="M3.6 9l6.4 3.1L16.4 9l0 1.8-6.4 3.1L3.6 10.8z" fill="#3d3887" opacity="0.75"/>
+          <path d="M3.6 13l6.4 3.1L16.4 13l0 1.8-6.4 3.1L3.6 14.8z" fill="#3d3887" opacity="0.5"/>
+        </svg>
+        <span>syntax</span>
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a href="#agents">Les agents</a>
+        <a href="capture.html">La notice</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-content container">
+      {{ content }}
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+            <path d="M10 3.2l6.4 3.1L10 9.4 3.6 6.3z" fill="#f7f4ed"/>
+            <path d="M3.6 9l6.4 3.1L16.4 9l0 1.8-6.4 3.1L3.6 10.8z" fill="#f7f4ed" opacity="0.75"/>
+            <path d="M3.6 13l6.4 3.1L16.4 13l0 1.8-6.4 3.1L3.6 14.8z" fill="#f7f4ed" opacity="0.5"/>
+          </svg>
+          syntax
+        </div>
+        <p class="footer-tag">La mémoire vivante des langages de programmation.</p>
+        <nav class="footer-nav" aria-label="Navigation de pied de page">
+          <a href="#agents">Les agents</a>
+          <a href="capture.html">La notice</a>
+        </nav>
+      </div>
+      <p class="fine">© 2026 syntax</p>
+    </div>
+  </footer>
+
+</body>
+</html>
