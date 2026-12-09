@@ -1,2 +1,2 @@
-# syntax-seed
+# syntax
 IT programing sice ever

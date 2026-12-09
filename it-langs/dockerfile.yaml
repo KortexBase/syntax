@@ -1,4 +1,4 @@
-# it-langs fiche — Dockerfile — corpus for the Pica agent (syntax-seed)
+# it-langs fiche — Dockerfile — corpus for the Pica agent (syntax)
 name: Dockerfile
 slug: dockerfile
 first_appeared: 2013
